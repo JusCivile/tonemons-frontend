@@ -1,0 +1,143 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "close": "Close",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "retry": "Retry"
+  },
+  "navigation": {
+    "home": "Home",
+    "bots": "My Bots",
+    "wallet": "Wallet",
+    "referrals": "Referrals",
+    "tasks": "Tasks"
+  },
+  "header": {
+    "balance": "Balance",
+    "settings": "Settings",
+    "stats": "Stats"
+  },
+  "home": {
+    "title": "TONemons",
+    "subtitle": "Spin the wheel and win TON!",
+    "spin_button": "SPIN",
+    "auto_spin": "Auto Spin",
+    "bet_amount": "Bet Amount",
+    "mode_normal": "Normal",
+    "mode_gold": "Golden",
+    "insufficient_balance": "Insufficient balance",
+    "spin_result": "You won {{amount}} TON!",
+    "bot_won": "You won a {{rarity}} bot!",
+    "gold_spin_won": "Golden Spin unlocked!",
+    "hold_to_autospin": "Hold for 2 seconds to start Auto Spin"
+  },
+  "wallet": {
+    "title": "Wallet",
+    "total_balance": "Total Balance",
+    "in_balance": "Bonus Balance",
+    "out_balance": "Game Balance",
+    "topup": "Top Up",
+    "withdraw": "Withdraw",
+    "history": "Transaction History",
+    "link_wallet": "Link TON Wallet",
+    "wallet_linked": "Wallet Linked",
+    "topup_bonus": "Get +10% bonus for deposits ≥10 TON",
+    "withdraw_note": "Withdrawals require admin approval",
+    "transaction_types": {
+      "topup": "Top Up",
+      "withdraw": "Withdrawal",
+      "spin_win": "Spin Win",
+      "spin_loss": "Spin Bet",
+      "bonus": "Bonus",
+      "referral": "Referral"
+    }
+  },
+  "bots": {
+    "title": "My Bots",
+    "no_bots": "No bots yet",
+    "daily_income": "Daily Income",
+    "level": "Level",
+    "rarity": "Rarity",
+    "upgrade": "Upgrade",
+    "total_bots": "Total Bots",
+    "total_income": "Total Daily Income",
+    "rarities": {
+      "common": "Common",
+      "rare": "Rare",
+      "epic": "Epic",
+      "legendary": "Legendary"
+    }
+  },
+  "referrals": {
+    "title": "Referrals",
+    "invite_friends": "Invite Friends",
+    "total_referrals": "Total Referrals",
+    "unclaimed_rewards": "Unclaimed Rewards",
+    "claim_rewards": "Claim Rewards",
+    "referral_link": "Your Referral Link",
+    "share_message": "Join TONemons and start earning TON! Use my referral link:",
+    "copy_link": "Copy Link",
+    "link_copied": "Link copied to clipboard!",
+    "no_referrals": "No referrals yet"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "daily_tasks": "Daily Tasks",
+    "special_tasks": "Special Tasks",
+    "completed": "Completed",
+    "claim_reward": "Claim Reward",
+    "progress": "Progress",
+    "reward": "Reward"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "sound": "Sound Effects",
+    "vibration": "Vibration",
+    "theme": "Theme",
+    "languages": {
+      "en": "English",
+      "ru": "Русский",
+      "fr": "Français",
+      "es": "Español",
+      "pt": "Português",
+      "de": "Deutsch"
+    }
+  },
+  "stats": {
+    "title": "Account Statistics",
+    "member_since": "Member Since",
+    "total_spins": "Total Spins",
+    "total_winnings": "Total Winnings",
+    "favorite_mode": "Favorite Mode",
+    "win_rate": "Win Rate",
+    "level": "Level",
+    "experience": "Experience"
+  },
+  "errors": {
+    "network_error": "Network error. Please check your connection.",
+    "invalid_amount": "Invalid amount",
+    "insufficient_balance": "Insufficient balance",
+    "spin_failed": "Spin failed. Please try again.",
+    "autospin_failed": "Auto spin failed",
+    "wallet_connection_failed": "Failed to connect wallet",
+    "generic_error": "Something went wrong. Please try again."
+  },
+  "success": {
+    "spin_success": "Spin completed successfully!",
+    "wallet_linked": "Wallet linked successfully!",
+    "topup_success": "Top-up completed successfully!",
+    "withdrawal_requested": "Withdrawal request submitted!",
+    "settings_saved": "Settings saved!",
+    "task_completed": "Task completed!"
+  }
+}

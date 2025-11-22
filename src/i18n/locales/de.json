@@ -1,0 +1,50 @@
+{
+  "common": {
+    "loading": "Lädt...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "close": "Schließen",
+    "save": "Speichern",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Vorherige",
+    "retry": "Wiederholen"
+  },
+  "navigation": {
+    "home": "Startseite",
+    "bots": "Meine Bots",
+    "wallet": "Wallet",
+    "referrals": "Empfehlungen",
+    "tasks": "Aufgaben"
+  },
+  "home": {
+    "title": "TONemons",
+    "subtitle": "Drehe das Rad und gewinne TON!",
+    "spin_button": "DREHEN",
+    "auto_spin": "Auto Drehen",
+    "bet_amount": "Einsatzhöhe",
+    "mode_normal": "Normal",
+    "mode_gold": "Golden",
+    "insufficient_balance": "Unzureichendes Guthaben",
+    "hold_to_autospin": "2 Sekunden halten für Auto-Drehen"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "sound": "Soundeffekte",
+    "vibration": "Vibration",
+    "theme": "Theme",
+    "languages": {
+      "en": "English",
+      "ru": "Русский",
+      "fr": "Français",
+      "es": "Español",
+      "pt": "Português",
+      "de": "Deutsch"
+    }
+  }
+}

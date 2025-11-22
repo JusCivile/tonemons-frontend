@@ -1,0 +1,50 @@
+{
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Fechar",
+    "save": "Salvar",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "retry": "Tentar Novamente"
+  },
+  "navigation": {
+    "home": "Início",
+    "bots": "Meus Bots",
+    "wallet": "Carteira",
+    "referrals": "Indicações",
+    "tasks": "Tarefas"
+  },
+  "home": {
+    "title": "TONemons",
+    "subtitle": "Gire a roda e ganhe TON!",
+    "spin_button": "GIRAR",
+    "auto_spin": "Giro Automático",
+    "bet_amount": "Valor da Aposta",
+    "mode_normal": "Normal",
+    "mode_gold": "Dourado",
+    "insufficient_balance": "Saldo insuficiente",
+    "hold_to_autospin": "Segure por 2 segundos para giro automático"
+  },
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma",
+    "sound": "Efeitos Sonoros",
+    "vibration": "Vibração",
+    "theme": "Tema",
+    "languages": {
+      "en": "English",
+      "ru": "Русский",
+      "fr": "Français",
+      "es": "Español",
+      "pt": "Português",
+      "de": "Deutsch"
+    }
+  }
+}

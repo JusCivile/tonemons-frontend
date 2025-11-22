@@ -1,0 +1,143 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успех",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "close": "Закрыть",
+    "save": "Сохранить",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "back": "Назад",
+    "next": "Далее",
+    "previous": "Предыдущий",
+    "retry": "Повторить"
+  },
+  "navigation": {
+    "home": "Главная",
+    "bots": "Мои боты",
+    "wallet": "Кошелёк",
+    "referrals": "Рефералы",
+    "tasks": "Задания"
+  },
+  "header": {
+    "balance": "Баланс",
+    "settings": "Настройки",
+    "stats": "Статистика"
+  },
+  "home": {
+    "title": "TONemons",
+    "subtitle": "Крути колесо и выигрывай TON!",
+    "spin_button": "КРУТИТЬ",
+    "auto_spin": "Авто спин",
+    "bet_amount": "Ставка",
+    "mode_normal": "Обычный",
+    "mode_gold": "Золотой",
+    "insufficient_balance": "Недостаточно средств",
+    "spin_result": "Вы выиграли {{amount}} TON!",
+    "bot_won": "Вы выиграли {{rarity}} бота!",
+    "gold_spin_won": "Золотой спин разблокирован!",
+    "hold_to_autospin": "Удерживайте 2 секунды для авто спина"
+  },
+  "wallet": {
+    "title": "Кошелёк",
+    "total_balance": "Общий баланс",
+    "in_balance": "Бонусный баланс",
+    "out_balance": "Игровой баланс",
+    "topup": "Пополнить",
+    "withdraw": "Вывести",
+    "history": "История транзакций",
+    "link_wallet": "Привязать TON кошелёк",
+    "wallet_linked": "Кошелёк привязан",
+    "topup_bonus": "Получите +10% бонус за депозиты ≥10 TON",
+    "withdraw_note": "Выводы требуют одобрения администратора",
+    "transaction_types": {
+      "topup": "Пополнение",
+      "withdraw": "Вывод",
+      "spin_win": "Выигрыш",
+      "spin_loss": "Ставка",
+      "bonus": "Бонус",
+      "referral": "Реферал"
+    }
+  },
+  "bots": {
+    "title": "Мои боты",
+    "no_bots": "Ботов пока нет",
+    "daily_income": "Ежедневный доход",
+    "level": "Уровень",
+    "rarity": "Редкость",
+    "upgrade": "Улучшить",
+    "total_bots": "Всего ботов",
+    "total_income": "Общий ежедневный доход",
+    "rarities": {
+      "common": "Обычный",
+      "rare": "Редкий",
+      "epic": "Эпический",
+      "legendary": "Легендарный"
+    }
+  },
+  "referrals": {
+    "title": "Рефералы",
+    "invite_friends": "Пригласить друзей",
+    "total_referrals": "Всего рефералов",
+    "unclaimed_rewards": "Невостребованные награды",
+    "claim_rewards": "Получить награды",
+    "referral_link": "Ваша реферальная ссылка",
+    "share_message": "Присоединяйтесь к TONemons и начните зарабатывать TON! Используйте мою реферальную ссылку:",
+    "copy_link": "Копировать ссылку",
+    "link_copied": "Ссылка скопирована в буфер обмена!",
+    "no_referrals": "Рефералов пока нет"
+  },
+  "tasks": {
+    "title": "Задания",
+    "daily_tasks": "Ежедневные задания",
+    "special_tasks": "Специальные задания",
+    "completed": "Выполнено",
+    "claim_reward": "Получить награду",
+    "progress": "Прогресс",
+    "reward": "Награда"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "sound": "Звуковые эффекты",
+    "vibration": "Вибрация",
+    "theme": "Тема",
+    "languages": {
+      "en": "English",
+      "ru": "Русский",
+      "fr": "Français",
+      "es": "Español",
+      "pt": "Português",
+      "de": "Deutsch"
+    }
+  },
+  "stats": {
+    "title": "Статистика аккаунта",
+    "member_since": "Участник с",
+    "total_spins": "Всего спинов",
+    "total_winnings": "Общие выигрыши",
+    "favorite_mode": "Любимый режим",
+    "win_rate": "Процент побед",
+    "level": "Уровень",
+    "experience": "Опыт"
+  },
+  "errors": {
+    "network_error": "Ошибка сети. Проверьте соединение.",
+    "invalid_amount": "Неверная сумма",
+    "insufficient_balance": "Недостаточно средств",
+    "spin_failed": "Ошибка спина. Попробуйте снова.",
+    "autospin_failed": "Ошибка авто спина",
+    "wallet_connection_failed": "Не удалось подключить кошелёк",
+    "generic_error": "Что-то пошло не так. Попробуйте снова."
+  },
+  "success": {
+    "spin_success": "Спин выполнен успешно!",
+    "wallet_linked": "Кошелёк успешно привязан!",
+    "topup_success": "Пополнение выполнено успешно!",
+    "withdrawal_requested": "Запрос на вывод отправлен!",
+    "settings_saved": "Настройки сохранены!",
+    "task_completed": "Задание выполнено!"
+  }
+}

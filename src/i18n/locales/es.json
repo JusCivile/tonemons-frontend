@@ -1,0 +1,58 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "retry": "Reintentar"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "bots": "Mis Bots",
+    "wallet": "Billetera",
+    "referrals": "Referencias",
+    "tasks": "Tareas"
+  },
+  "header": {
+    "balance": "Saldo",
+    "settings": "Configuración",
+    "stats": "Estadísticas"
+  },
+  "home": {
+    "title": "TONemons",
+    "subtitle": "¡Gira la rueda y gana TON!",
+    "spin_button": "GIRAR",
+    "auto_spin": "Giro Automático",
+    "bet_amount": "Cantidad de Apuesta",
+    "mode_normal": "Normal",
+    "mode_gold": "Dorado",
+    "insufficient_balance": "Saldo insuficiente",
+    "spin_result": "¡Ganaste {{amount}} TON!",
+    "bot_won": "¡Ganaste un bot {{rarity}}!",
+    "gold_spin_won": "¡Giro dorado desbloqueado!",
+    "hold_to_autospin": "Mantén presionado 2 segundos para giro automático"
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "sound": "Efectos de Sonido",
+    "vibration": "Vibración",
+    "theme": "Tema",
+    "languages": {
+      "en": "English",
+      "ru": "Русский",
+      "fr": "Français",
+      "es": "Español",
+      "pt": "Português",
+      "de": "Deutsch"
+    }
+  }
+}

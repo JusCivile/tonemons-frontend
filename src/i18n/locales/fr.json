@@ -1,0 +1,71 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "save": "Sauvegarder",
+    "edit": "Éditer",
+    "delete": "Supprimer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "retry": "Réessayer"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "bots": "Mes Bots",
+    "wallet": "Portefeuille",
+    "referrals": "Parrainages",
+    "tasks": "Tâches"
+  },
+  "header": {
+    "balance": "Solde",
+    "settings": "Paramètres",
+    "stats": "Statistiques"
+  },
+  "home": {
+    "title": "TONemons",
+    "subtitle": "Tournez la roue et gagnez des TON!",
+    "spin_button": "TOURNER",
+    "auto_spin": "Rotation Auto",
+    "bet_amount": "Mise",
+    "mode_normal": "Normal",
+    "mode_gold": "Doré",
+    "insufficient_balance": "Solde insuffisant",
+    "spin_result": "Vous avez gagné {{amount}} TON!",
+    "bot_won": "Vous avez gagné un bot {{rarity}}!",
+    "gold_spin_won": "Rotation dorée débloquée!",
+    "hold_to_autospin": "Maintenez 2 secondes pour la rotation auto"
+  },
+  "wallet": {
+    "title": "Portefeuille",
+    "total_balance": "Solde Total",
+    "in_balance": "Solde Bonus",
+    "out_balance": "Solde de Jeu",
+    "topup": "Recharger",
+    "withdraw": "Retirer",
+    "history": "Historique des Transactions",
+    "link_wallet": "Lier le Portefeuille TON",
+    "wallet_linked": "Portefeuille Lié",
+    "topup_bonus": "Obtenez +10% de bonus pour les dépôts ≥10 TON",
+    "withdraw_note": "Les retraits nécessitent l'approbation de l'administrateur"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "sound": "Effets Sonores",
+    "vibration": "Vibration",
+    "theme": "Thème",
+    "languages": {
+      "en": "English",
+      "ru": "Русский",
+      "fr": "Français",
+      "es": "Español",
+      "pt": "Português",
+      "de": "Deutsch"
+    }
+  }
+}

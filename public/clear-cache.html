@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear Cache</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+        .button.danger {
+            background-color: #dc3545;
+        }
+        .button.danger:hover {
+            background-color: #c82333;
+        }
+        .status {
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+        }
+        .error {
+            background-color: #f8d7da;
+            border: 1px solid #f5c6cb;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧹 Очистка кэша приложения</h1>
+        
+        <div id="status" class="status" style="display: none;"></div>
+        
+        <button class="button" onclick="clearAllCaches()">
+            🗑️ Очистить все кэши
+        </button>
+        
+        <button class="button" onclick="clearLocalStorage()">
+            📦 Очистить localStorage
+        </button>
+        
+        <button class="button" onclick="clearSessionStorage()">
+            🗂️ Очистить sessionStorage
+        </button>
+        
+        <button class="button" onclick="clearIndexedDB()">
+            🗄️ Очистить IndexedDB
+        </button>
+        
+        <button class="button" onclick="unregisterServiceWorker()">
+            🔄 Удалить Service Worker
+        </button>
+        
+        <button class="button danger" onclick="forceReload()">
+            ⚡ Принудительная перезагрузка
+        </button>
+        
+        <button class="button" onclick="goToApp()">
+            🏠 Перейти в приложение
+        </button>
+    </div>
+
+    <script>
+        function showStatus(message, isError = false) {
+            const status = document.getElementById('status');
+            status.textContent = message;
+            status.className = isError ? 'status error' : 'status';
+            status.style.display = 'block';
+        }
+
+        async function clearAllCaches() {
+            try {
+                showStatus('Очистка всех кэшей...');
+                
+                // Очищаем Cache API
+                if ('caches' in window) {
+                    const cacheNames = await caches.keys();
+                    await Promise.all(cacheNames.map(name => caches.delete(name)));
+                    console.log('Cleared caches:', cacheNames);
+                }
+                
+                // Очищаем localStorage
+                localStorage.clear();
+                
+                // Очищаем sessionStorage
+                sessionStorage.clear();
+                
+                // Очищаем IndexedDB
+                if ('indexedDB' in window) {
+                    const databases = await indexedDB.databases();
+                    await Promise.all(databases.map(db => indexedDB.deleteDatabase(db.name)));
+                }
+                
+                showStatus('✅ Все кэши успешно очищены!');
+            } catch (error) {
+                showStatus('❌ Ошибка при очистке кэшей: ' + error.message, true);
+            }
+        }
+
+        function clearLocalStorage() {
+            try {
+                localStorage.clear();
+                showStatus('✅ localStorage очищен!');
+            } catch (error) {
+                showStatus('❌ Ошибка при очистке localStorage: ' + error.message, true);
+            }
+        }
+
+        function clearSessionStorage() {
+            try {
+                sessionStorage.clear();
+                showStatus('✅ sessionStorage очищен!');
+            } catch (error) {
+                showStatus('❌ Ошибка при очистке sessionStorage: ' + error.message, true);
+            }
+        }
+
+        async function clearIndexedDB() {
+            try {
+                if ('indexedDB' in window) {
+                    const databases = await indexedDB.databases();
+                    await Promise.all(databases.map(db => indexedDB.deleteDatabase(db.name)));
+                    showStatus('✅ IndexedDB очищен!');
+                } else {
+                    showStatus('❌ IndexedDB не поддерживается');
+                }
+            } catch (error) {
+                showStatus('❌ Ошибка при очистке IndexedDB: ' + error.message, true);
+            }
+        }
+
+        async function unregisterServiceWorker() {
+            try {
+                if ('serviceWorker' in navigator) {
+                    const registrations = await navigator.serviceWorker.getRegistrations();
+                    await Promise.all(registrations.map(registration => registration.unregister()));
+                    showStatus('✅ Service Worker удален!');
+                } else {
+                    showStatus('❌ Service Worker не поддерживается');
+                }
+            } catch (error) {
+                showStatus('❌ Ошибка при удалении Service Worker: ' + error.message, true);
+            }
+        }
+
+        function forceReload() {
+            const url = new URL(window.location);
+            url.pathname = '/';
+            url.searchParams.set('clear', Date.now());
+            window.location.href = url.toString();
+        }
+
+        function goToApp() {
+            window.location.href = '/';
+        }
+
+        // Показываем информацию о текущем состоянии
+        window.addEventListener('load', () => {
+            const info = [];
+            
+            if ('caches' in window) {
+                caches.keys().then(names => {
+                    if (names.length > 0) {
+                        info.push(`Кэши: ${names.length}`);
+                    }
+                });
+            }
+            
+            if (localStorage.length > 0) {
+                info.push(`localStorage: ${localStorage.length} ключей`);
+            }
+            
+            if (sessionStorage.length > 0) {
+                info.push(`sessionStorage: ${sessionStorage.length} ключей`);
+            }
+            
+            if (info.length > 0) {
+                showStatus('📊 Текущее состояние: ' + info.join(', '));
+            }
+        });
+    </script>
+</body>
+</html>

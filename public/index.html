@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="TONemons - Spin the wheel and win TON cryptocurrency!"
+    />
+    <title>TONemons</title>
+    
+    <!-- Telegram WebApp Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+
+    <script>
+        // Система версионирования и очистки кэша
+        (function() {
+            'use strict';
+            
+            // Генерируем версию билда
+            const buildVersion = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+            console.log('🏗️ Build version:', buildVersion);
+            
+            // Добавляем версию в URL для обхода кэша
+            if (window.location.search.indexOf('v=') === -1) {
+                const url = new URL(window.location);
+                url.searchParams.set('v', buildVersion);
+                if (url.toString() !== window.location.href) {
+                    window.history.replaceState({}, '', url);
+                }
+            }
+            
+            // Проблемные хеши файлов (добавьте ваши)
+            const problematicFileHashes = ['Cs5uW1ZP', 'C563D_Dq'];
+            
+            // Перехватываем создание элементов для проверки на старые файлы
+            const originalCreateElement = document.createElement;
+            document.createElement = function(tagName) {
+                const element = originalCreateElement.call(this, tagName);
+                
+                if (tagName.toLowerCase() === 'script' || tagName.toLowerCase() === 'link') {
+                    const originalSetAttribute = element.setAttribute;
+                    element.setAttribute = function(name, value) {
+                        if (name === 'src' || name === 'href') {
+                            console.log(`📦 Loading ${tagName.toUpperCase()}:`, value);
+                            
+                            // Проверяем на старые файлы
+                            const hasOldFile = problematicFileHashes.some(hash => value.includes(hash));
+                            if (hasOldFile) {
+                                console.error('🚨 OLD FILE DETECTED:', value);
+                                emergencyCacheClear();
+                                return;
+                            }
+                        }
+                        return originalSetAttribute.call(this, name, value);
+                    };
+                }
+                
+                return element;
+            };
+            
+            // Функция экстренной очистки кэша
+            function emergencyCacheClear() {
+                console.log('🚨 EMERGENCY CACHE CLEAR!');
+                
+                try {
+                    // Очищаем все виды кэша
+                    localStorage.clear();
+                    sessionStorage.clear();
+                    
+                    if ('caches' in window) {
+                        caches.keys().then(keys => {
+                            keys.forEach(k => caches.delete(k));
+                        });
+                    }
+                    
+                    if ('indexedDB' in window) {
+                        indexedDB.databases().then(databases => {
+                            databases.forEach(db => {
+                                indexedDB.deleteDatabase(db.name);
+                            });
+                        }).catch(() => {});
+                    }
+                    
+                    // Принудительная перезагрузка с параметром очистки
+                    const currentUrl = new URL(window.location);
+                    currentUrl.searchParams.set('clear', Date.now());
+                    window.location.href = currentUrl.toString();
+                    
+                } catch (error) {
+                    console.error('❌ Error during emergency cache clear:', error);
+                    window.location.reload(true);
+                }
+            }
+            
+            // Обработчик ошибок загрузки ресурсов
+            window.addEventListener("error", function(e) {
+                if (e.target.tagName === "SCRIPT" || e.target.tagName === "LINK") {
+                    console.warn("🚨 Resource load error:", e.target.src || e.target.href);
+                    emergencyCacheClear();
+                }
+            }, true);
+            
+            // Проверка на черный экран через 10 секунд (увеличили время)
+            setTimeout(() => {
+                const root = document.getElementById('root');
+                if (root && root.children.length === 0) {
+                    console.warn('🚨 Black screen detected after 10 seconds, performing emergency cache clear');
+                    // Проверяем, не было ли уже экстренной очистки
+                    const emergencyCount = parseInt(localStorage.getItem('emergencyCount') || '0');
+                    if (emergencyCount < 2) {
+                        emergencyCacheClear();
+                    } else {
+                        console.warn('⚠️ Emergency cache clear already attempted, not clearing again');
+                    }
+                }
+            }, 10000);
+            
+        })();
+    </script>
+  </body>
+</html>

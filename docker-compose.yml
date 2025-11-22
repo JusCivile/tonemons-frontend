@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - REACT_APP_API_URL=http://localhost:8200
+      - REACT_APP_WS_URL=ws://localhost:8200
+      - REACT_APP_DEBUG=true
+    networks:
+      - tonemons_network
+
+networks:
+  tonemons_network:
+    driver: bridge
